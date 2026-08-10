@@ -7,9 +7,7 @@ Uses:
   - Groq API               : FREE LLM (LLaMA 3)
   - PyMuPDF                : FREE PDF text extraction
 
-  Yumna Naveed
-  Yusra Isar
-  Reyan Afzal
+
 
 """
 
